@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/binancef/:path*",
+      "destination": "https://fapi.binance.com/:path*"
+    },
+    {
+      "source": "/bitget/(.*)",
+      "destination": "https://api.bitget.com/$1"
+    },
+    {
+      "source": "/fng/(.*)",
+      "destination": "https://api.alternative.me/$1"
+    }
+  ]
+}
